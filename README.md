@@ -1,16 +1,25 @@
-## Hi there 👋
+# João Luiz Machado Thiesen
 
-<!--
-**joao8698/joao8698** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Backend Python focado em:
+- Django
+- APIs REST
+- Automações
+- Integrações
+- Sistemas Web
 
-Here are some ideas to get you started:
+## Tecnologias
+- Python
+- Django
+- PostgreSQL
+- FastAPI
+- JavaScript
+- HTML/CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projeto Principal
+### Conecta Serviços
+Plataforma para conexão entre clientes e profissionais.
+CRM IA WhatsApp.
+
+## Contato
+LinkedIn: https://www.linkedin.com/in/joaoluizpython/
+Email: joaobusiness86@gmail.com
